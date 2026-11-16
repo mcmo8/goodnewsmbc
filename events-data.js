@@ -64,21 +64,6 @@ const GNMBC_EVENTS = [
 
   /* ---------- CALENDAR: weekly snapshot of the church calendar, do not hand-edit ---------- */
   {
-    id: "outing-fellowship-baptist-church-2026-10-11",
-    title: "Outing - Fellowship Baptist Church",
-    date: "2026-10-11",
-    time: "3:00 PM",
-    location: "Fellowship Baptist Church",
-    category: "Fellowship",
-    tags: ["outreach"],
-    description: "Call or email the church office for details.",
-    flyer: "",
-    note: "",
-    sample: false,
-    source: "calendar"
-  },
-
-  {
     id: "wmu-prayer-breakfast-2026-10-17",
     title: "WMU Prayer Breakfast",
     date: "2026-10-17",
