@@ -64,21 +64,6 @@ const GNMBC_EVENTS = [
 
   /* ---------- CALENDAR: weekly snapshot of the church calendar, do not hand-edit ---------- */
   {
-    id: "wmu-prayer-breakfast-2026-10-17",
-    title: "WMU Prayer Breakfast",
-    date: "2026-10-17",
-    time: "10:00 AM",
-    location: "Good News MBC",
-    category: "Women's Ministry",
-    tags: ["womens"],
-    description: "Call or email the church office for details.",
-    flyer: "",
-    note: "",
-    sample: false,
-    source: "calendar"
-  },
-
-  {
     id: "church-meeting-2026-10-31",
     title: "Church Meeting",
     date: "2026-10-31",
