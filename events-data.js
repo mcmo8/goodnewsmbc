@@ -64,21 +64,6 @@ const GNMBC_EVENTS = [
 
   /* ---------- CALENDAR: weekly snapshot of the church calendar, do not hand-edit ---------- */
   {
-    id: "church-meeting-2026-10-31",
-    title: "Church Meeting",
-    date: "2026-10-31",
-    time: "10:00 AM",
-    location: "Good News MBC",
-    category: "Worship",
-    tags: ["worship"],
-    description: "Call or email the church office for details.",
-    flyer: "",
-    note: "",
-    sample: false,
-    source: "calendar"
-  },
-
-  {
     id: "outing-fellowship-baptist-church-2026-11-14",
     title: "Outing - Fellowship Baptist Church",
     date: "2026-11-14",
