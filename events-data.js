@@ -76,6 +76,21 @@ const GNMBC_EVENTS = [
     note: "",
     sample: false,
     source: "calendar"
+  },
+
+  {
+    id: "wedding-2027-02-26",
+    title: "Wedding",
+    date: "2027-02-26",
+    time: "",
+    location: "Good News MBC",
+    category: "Church Event",
+    tags: ["general"],
+    description: "Call or email the church office for details.",
+    flyer: "",
+    note: "",
+    sample: false,
+    source: "calendar"
   }
 
 ];
